@@ -13,7 +13,7 @@ Click into either folder for full details, install instructions, and usage examp
 
 ## About the Lab
 
-The [Planetary Health Informatics Lab](https://www.ndorms.ox.ac.uk/research/research-groups/planetary-health-informatics-1), based in NDORMS at the University of Oxford, is led by [Dr Sara Khalid](https://www.ndorms.ox.ac.uk/team/sara-khalid). Code in this repo supports our flagship platform [TerraHealth](https://www.terrahealth.net/) ([repo](https://github.com/phi-research/terrahealth)) along with the lab's [papers](https://github.com/phi-research/papers) and [dashboards](https://github.com/phi-research/dashboards).
+The [Planetary Health Informatics Lab](https://www.ndorms.ox.ac.uk/research/research-groups/planetary-health-informatics-1), based in NDORMS at the University of Oxford, is led by [Dr Sara Khalid](https://www.ndorms.ox.ac.uk/team/sara-khalid). Code in this repo supports our flagship platform [TerraHealth](https://www.terrahealth.net/) ([repo](https://github.com/phi-research/terrahealth)) along with the lab's [models](https://github.com/phi-research/models) and [dashboards](https://github.com/phi-research/dashboards).
 
 ---
 

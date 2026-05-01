@@ -1,6 +1,6 @@
 # Code Utilities — `philab`
 
-Reusable Python utilities used across the lab's [papers](https://github.com/phi-research/papers) and [dashboards](https://github.com/phi-research/dashboards). Currently focused on **Earth-Engine-backed data loaders** that fetch climate, Earth-observation, and satellite-embedding data at lat/lon points.
+Reusable Python utilities used across the lab's [models](https://github.com/phi-research/models) and [dashboards](https://github.com/phi-research/dashboards). Currently focused on **Earth-Engine-backed data loaders** that fetch climate, Earth-observation, and satellite-embedding data at lat/lon points.
 
 ---
 
