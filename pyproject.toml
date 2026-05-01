@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "phi-shared"
+version = "0.1.0"
+description = "Shared code utilities for the Oxford Planetary Health Informatics Lab"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Oxford Planetary Health Informatics Lab", email = "orms1036@ox.ac.uk" },
+]
+keywords = ["planetary-health", "earth-observation", "era5", "alphaearth", "google-earth-engine"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: GIS",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+]
+dependencies = [
+    "earthengine-api>=0.1.380",
+    "pandas>=1.5",
+    "numpy>=1.23",
+]
+
+[project.urls]
+Homepage = "https://github.com/phi-research/shared"
+Lab = "https://www.ndorms.ox.ac.uk/research/research-groups/planetary-health-informatics-1"
+Platform = "https://www.terrahealth.net/"
+
+[tool.hatch.build.targets.wheel]
+packages = ["phi_shared"]

@@ -1,0 +1,5 @@
+# Runtime dependencies for the phi_shared package.
+# For development, prefer `pip install -e .` (uses pyproject.toml).
+earthengine-api>=0.1.380
+pandas>=1.5
+numpy>=1.23
