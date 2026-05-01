@@ -79,7 +79,7 @@ If you use this toolbox in published work, please cite the lab and link to the s
 - **Lab:** [Planetary Health Informatics Lab](https://www.ndorms.ox.ac.uk/research/research-groups/planetary-health-informatics-1), NDORMS, University of Oxford
 - **Head of Lab:** [Dr Sara Khalid](https://www.ndorms.ox.ac.uk/team/sara-khalid)
 - **GitHub:** [@phi-research](https://github.com/phi-research)
-- **Email:** oxfordphi@gmail.com
+- **Email:** orms1036@ox.ac.uk
 
 ---
 
