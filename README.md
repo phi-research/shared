@@ -4,7 +4,7 @@ The lab's **shared resources** repository. Two top-level folders, two clear purp
 
 | Folder | What it's for |
 |--------|---------------|
-| 🧰 [`code_utilities/`](code_utilities) | Reusable Python code (the `phi_shared` package — Earth-Engine-backed data loaders for ERA5, CHIRPS, MODIS NDVI, VIIRS nightlights, AlphaEarth) imported by our papers and dashboards. |
+| 🧰 [`code_utilities/`](code_utilities) | Reusable Python code (the `philab` package — Earth-Engine-backed data loaders for ERA5, CHIRPS, MODIS NDVI, VIIRS nightlights, AlphaEarth) imported by our papers and dashboards. |
 | 📅 [`lab_resources/`](lab_resources) | Living documents the whole lab uses — currently the conference deadlines tracker. |
 
 Click into either folder for full details, install instructions, and usage examples.

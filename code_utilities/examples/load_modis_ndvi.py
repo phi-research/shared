@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from phi_shared.data_loaders import download_modis_ndvi
+from philab.data_loaders import download_modis_ndvi
 
 HERE = Path(__file__).resolve().parent
 

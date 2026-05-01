@@ -13,7 +13,7 @@ Authenticate once on the machine:
 Then call from Python:
 
     import pandas as pd
-    from phi_shared.data_loaders import download_alphaearth_embeddings
+    from philab.data_loaders import download_alphaearth_embeddings
 
     pts = pd.read_csv("locations.csv")          # must have lat,lon columns
     df = download_alphaearth_embeddings(pts, year=2023)

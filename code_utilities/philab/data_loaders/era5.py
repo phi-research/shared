@@ -12,7 +12,7 @@ Authenticate once on the machine:
 Then call from Python:
 
     import pandas as pd
-    from phi_shared.data_loaders import download_era5_temperature
+    from philab.data_loaders import download_era5_temperature
 
     pts = pd.DataFrame({
         "id":  ["oxford", "london"],

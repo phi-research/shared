@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from phi_shared.data_loaders import download_era5_temperature
+from philab.data_loaders import download_era5_temperature
 
 HERE = Path(__file__).resolve().parent
 

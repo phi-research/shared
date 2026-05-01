@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "phi-shared"
+name = "philab"
 version = "0.1.0"
 description = "Shared code utilities for the Oxford Planetary Health Informatics Lab"
 readme = "README.md"
@@ -35,4 +35,4 @@ Lab = "https://www.ndorms.ox.ac.uk/research/research-groups/planetary-health-inf
 Platform = "https://www.terrahealth.net/"
 
 [tool.hatch.build.targets.wheel]
-packages = ["phi_shared"]
+packages = ["philab"]

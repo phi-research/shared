@@ -14,7 +14,7 @@ Authenticate once on the machine:
 Then call from Python:
 
     import pandas as pd
-    from phi_shared.data_loaders import download_modis_ndvi
+    from philab.data_loaders import download_modis_ndvi
 
     pts = pd.read_csv("locations.csv")          # must have lat,lon columns
     df = download_modis_ndvi(pts, "2024-01-01", "2025-01-01")

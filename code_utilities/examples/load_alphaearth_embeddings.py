@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from phi_shared.data_loaders import download_alphaearth_embeddings
+from philab.data_loaders import download_alphaearth_embeddings
 
 HERE = Path(__file__).resolve().parent
 

@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from phi_shared.data_loaders import download_viirs_nightlights
+from philab.data_loaders import download_viirs_nightlights
 
 HERE = Path(__file__).resolve().parent
 

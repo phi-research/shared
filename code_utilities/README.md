@@ -1,4 +1,4 @@
-# Code Utilities — `phi_shared`
+# Code Utilities — `philab`
 
 Reusable Python utilities used across the lab's [papers](https://github.com/phi-research/papers) and [dashboards](https://github.com/phi-research/dashboards). Currently focused on **Earth-Engine-backed data loaders** that fetch climate, Earth-observation, and satellite-embedding data at lat/lon points.
 
@@ -8,7 +8,7 @@ Reusable Python utilities used across the lab's [papers](https://github.com/phi-
 
 ```
 code_utilities/
-├── phi_shared/
+├── philab/
 │   ├── __init__.py
 │   └── data_loaders/
 │       ├── _gee.py                # GEE auth helper (internal)
@@ -77,7 +77,7 @@ All loaders accept any DataFrame with `lat`/`lon` columns (auto-generates `id` i
 
 ```python
 import pandas as pd
-from phi_shared.data_loaders import (
+from philab.data_loaders import (
     download_era5_temperature,
     download_chirps_rainfall,
     download_modis_ndvi,
@@ -104,7 +104,7 @@ features by hand.
 
 ## Adding a new loader
 
-The data-loader files all follow the same shape — `_sample_*` helper does the GEE work, the public `download_*` function handles aggregation and CSV output. Mirror an existing file (e.g. `chirps.py`) and add the function to the public re-exports in `phi_shared/data_loaders/__init__.py`.
+The data-loader files all follow the same shape — `_sample_*` helper does the GEE work, the public `download_*` function handles aggregation and CSV output. Mirror an existing file (e.g. `chirps.py`) and add the function to the public re-exports in `philab/data_loaders/__init__.py`.
 
 ---
 

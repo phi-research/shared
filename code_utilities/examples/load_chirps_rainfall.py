@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from phi_shared.data_loaders import download_chirps_rainfall
+from philab.data_loaders import download_chirps_rainfall
 
 HERE = Path(__file__).resolve().parent
 

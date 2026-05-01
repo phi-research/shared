@@ -13,7 +13,7 @@ Authenticate once on the machine:
 Then call from Python:
 
     import pandas as pd
-    from phi_shared.data_loaders import download_viirs_nightlights
+    from philab.data_loaders import download_viirs_nightlights
 
     pts = pd.read_csv("locations.csv")          # must have lat,lon columns
     df = download_viirs_nightlights(pts, "2023-01-01", "2024-01-01")
