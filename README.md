@@ -34,11 +34,13 @@ shared/
 ├── phi_shared/
 │   └── data_loaders/
 │       ├── era5.py          # download_era5_temperature
-│       └── alphaearth.py    # download_alphaearth_embeddings
+│       ├── alphaearth.py    # download_alphaearth_embeddings
+│       └── chirps.py        # download_chirps_rainfall
 ├── examples/
 │   ├── locations_sample.csv          # 6 lat/lon points
 │   ├── load_era5_temperature.py      # runnable end-to-end example
-│   └── load_alphaearth_embeddings.py # runnable end-to-end example
+│   ├── load_alphaearth_embeddings.py # runnable end-to-end example
+│   └── load_chirps_rainfall.py       # runnable end-to-end example
 ├── pyproject.toml
 └── requirements.txt
 ```
@@ -51,6 +53,7 @@ The rule of thumb for promoting code into `shared/`: if you'd write the same fun
 |----------|----------------|---------|
 | `download_era5_temperature(locations, start_date, end_date, …)` | [ECMWF/ERA5_LAND/DAILY_AGGR](https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_DAILY_AGGR) on GEE | Long-format DataFrame: `id, lat, lon, date, temperature_2m` (Celsius by default; pass `convert_to_celsius=False` for Kelvin) |
 | `download_alphaearth_embeddings(locations, year, …)` | [GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL) on GEE | Wide DataFrame: `id, lat, lon, A00..A63` (64-D embedding per point) |
+| `download_chirps_rainfall(locations, start_date, end_date, aggregation="daily", …)` | [UCSB-CHG/CHIRPS/DAILY](https://developers.google.com/earth-engine/datasets/catalog/UCSB-CHG_CHIRPS_DAILY) on GEE | Long-format DataFrame: `id, lat, lon, date, precipitation_mm` (or per-month / per-point totals when `aggregation="monthly"` / `"total"`) |
 
 Both accept any DataFrame with `lat` and `lon` columns (optional `id` column), chunk requests automatically (default `chunk_size=500`), and can write directly to a CSV via `output_csv=...`.
 
@@ -61,6 +64,7 @@ import pandas as pd
 from phi_shared.data_loaders import (
     download_era5_temperature,
     download_alphaearth_embeddings,
+    download_chirps_rainfall,
 )
 
 pts = pd.read_csv("examples/locations_sample.csv")  # id,lat,lon
@@ -75,6 +79,14 @@ temps = download_era5_temperature(
 emb = download_alphaearth_embeddings(
     pts,
     year=2023,
+    project="ee-your-project-id",
+)
+
+rain = download_chirps_rainfall(
+    pts,
+    start_date="2024-06-01",
+    end_date="2024-07-01",
+    aggregation="daily",  # or "monthly" / "total"
     project="ee-your-project-id",
 )
 ```
@@ -131,6 +143,7 @@ pip install git+https://github.com/phi-research/shared.git
 from phi_shared.data_loaders import (
     download_era5_temperature,
     download_alphaearth_embeddings,
+    download_chirps_rainfall,
 )
 ```
 
